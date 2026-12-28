@@ -15,13 +15,11 @@ I pay attention to the details that often get overlooked: spacing, motion, perfo
 
 ⚙️ **Backend:** Node.js, Express, Prisma, Drizzle ORM, REST APIs, Inngest, Socket.IO.
 
-🗄️ **Databases:** PostgreSQL, MongoDB, Redis, Supabase, NeonDB, Firebase.
+🗄️ **Databases:** PostgreSQL, MongoDB, Redis, Supabase, NeonDB.
 
 📱 **Mobile:** React Native, Expo.
 
-🖥️ **Desktop:** Electron.js.
-
-☁️ **Cloud & DevOps:** AWS, Docker, Vercel, Cloudflare, CI/CD, Nginx, Linux.
+☁️ **Cloud & DevOps:** AWS, Docker, Cloudflare, CI/CD, Nginx, Linux.
 
 🤖 **AI & Automation:** Gemini, OpenAI API, LLMs, AI Agents, Agentic AI, MCP.
 
