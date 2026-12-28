@@ -1,7 +1,7 @@
 
 ![Banner GitHub](./colors.jpg)
 
-# Abdullah Ramzan | Tech Explorer
+# 👨‍💻 Abdullah Ramzan | Design Engineer | Tech Explorer
 
 I work at the intersection of design and engineering, turning ideas into clean, fast, and usable interfaces.
 
