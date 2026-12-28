@@ -1,40 +1,43 @@
 
 ![Banner GitHub](./colors.jpg)
 
-## Abdullah Ramzan 👨‍💻
-### Developer · AI Builder · Tech Explorer
+# Abdullah Ramzan
 
-> Building scalable software, AI Powered workflows, and real world solutions.
+### Design Engineer · Building Digital Experiences
+
+> Turning thoughtful design into functional, well-crafted digital products.
+
+I work at the intersection of design and engineering, turning ideas into clean, fast, and usable interfaces.
+
+I pay attention to the details that often get overlooked: spacing, motion, performance, and usability. These small things make a noticeable difference in how a product feels.
+
+🌱 I believe a great product is not just about features and functionality. Thoughtful design and professional presentation can turn a good product into something remarkable.
 
 ## ⚡ Tech Stack
 
-🌐 **Frontend:** Next.js, React, Astro, TypeScript, Tailwind CSS, ShadCN, Framer Motion, GSAP, Zustand, Zod.<br>
-⚙️ **Backend:** Node.js, Express, Prisma, Drizzle ORM, REST APIs, Inngest, Socket.IO.<br>
-🗄️ **Databases:** PostgreSQL, MongoDB, Redis, Supabase, NeonDB, Firebase.<br>
-📱 **Mobile:** React Native, Expo.<br>
-🖥️ **Desktop:** Electron.js.<br>
-☁️ **Cloud & DevOps:** AWS, Docker, Vercel, Cloudflare, CI/CD, Nginx, Linux.<br>
-🤖 **AI & Automation:** Gemini, OpenAI API, LLMs, AI Agents, Agentic AI, MCP.<br>
+🌐 **Frontend:** Next.js, React, Astro, TypeScript, Tailwind CSS, ShadCN, Framer Motion, GSAP, Zustand, Zod.
+
+⚙️ **Backend:** Node.js, Express, Prisma, Drizzle ORM, REST APIs, Inngest, Socket.IO.
+
+🗄️ **Databases:** PostgreSQL, MongoDB, Redis, Supabase, NeonDB, Firebase.
+
+📱 **Mobile:** React Native, Expo.
+
+🖥️ **Desktop:** Electron.js.
+
+☁️ **Cloud & DevOps:** AWS, Docker, Vercel, Cloudflare, CI/CD, Nginx, Linux.
+
+🤖 **AI & Automation:** Gemini, OpenAI API, LLMs, AI Agents, Agentic AI, MCP.
+
 🧰 **Tools:** Git, GitHub, Figma, Cursor, Antigravity, VS Code.
 
 ## 🌱 Currently Exploring
 
-**AI · AI Agents · Cloud Architecture · Open Source**
+Design Engineering · Creative Development · AI Agents · Open Source
 
 ---
 
-## 🤝 Let’s Connect
 
-<p align="center">
-  <a href="https://linkedin.com/in/1xcoder" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
-  <a href="https://twitter.com/11xcoder" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
-  <a href="mailto:1xcoder@proton.me"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://1xcoder.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" /></a>
-  <a href="https://instagram.com/1x.coder" target="_blank"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-</p>
+## Explore 🔥 and Explode 💣 with Knowledge.
 
----
-
-## ✨ Let’s Build Something Extraordinary!
-> _"Explore 🔥 and Explode 💣 with knowledge."_— **Abdullah Ramzan**
 
