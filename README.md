@@ -1,11 +1,7 @@
 
 ![Banner GitHub](./colors.jpg)
 
-# Abdullah Ramzan
-
-### Design Engineer · Building Digital Experiences
-
-> Turning thoughtful design into functional, well-crafted digital products.
+# Abdullah Ramzan | Tech Explorer
 
 I work at the intersection of design and engineering, turning ideas into clean, fast, and usable interfaces.
 
