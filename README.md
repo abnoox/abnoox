@@ -27,13 +27,6 @@ I pay attention to the details that often get overlooked: spacing, motion, perfo
 
 🧰 **Tools:** Git, GitHub, Figma, Cursor, Antigravity, VS Code.
 
-## 🌱 Currently Exploring
-
-Design Engineering · Creative Development · AI Agents · Open Source
-
----
-
-
-## Explore 🔥 and Explode 💣 with Knowledge.
+# Explore 🔥 and Explode 💣 with Knowledge.
 
 
